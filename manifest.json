@@ -1,0 +1,573 @@
+{
+  "source_index": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/",
+  "reviewed": "2026-12-21",
+  "skills": [
+    {
+      "name": "kimball-requirements-discovery",
+      "title": "Gather business requirements and data realities",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/business-requirements-data-realities/",
+      "path": ".agents/skills/kimball-requirements-discovery/SKILL.md"
+    },
+    {
+      "name": "kimball-modeling-workshops",
+      "title": "Collaborative dimensional modeling workshops",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/collaborative-modeling-workshop/",
+      "path": ".agents/skills/kimball-modeling-workshops/SKILL.md"
+    },
+    {
+      "name": "kimball-four-step-design",
+      "title": "Four step dimensional design process",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/four-4-step-design-process/",
+      "path": ".agents/skills/kimball-four-step-design/SKILL.md"
+    },
+    {
+      "name": "kimball-business-processes",
+      "title": "Business processes",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/business-process/",
+      "path": ".agents/skills/kimball-business-processes/SKILL.md"
+    },
+    {
+      "name": "kimball-declare-grain",
+      "title": "Grain",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/",
+      "path": ".agents/skills/kimball-declare-grain/SKILL.md"
+    },
+    {
+      "name": "kimball-descriptive-dimensions",
+      "title": "Dimensions for descriptive context",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/dimensions-for-context/",
+      "path": ".agents/skills/kimball-descriptive-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-measurement-facts",
+      "title": "Facts for measurements",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/facts-for-measurement/",
+      "path": ".agents/skills/kimball-measurement-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-star-schema-olap",
+      "title": "Star schemas and OLAP cubes",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/star-schema-olap-cube/",
+      "path": ".agents/skills/kimball-star-schema-olap/SKILL.md"
+    },
+    {
+      "name": "kimball-extend-model",
+      "title": "Graceful extensions to dimensional models",
+      "category": "Fundamental Concepts",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/extensions/",
+      "path": ".agents/skills/kimball-extend-model/SKILL.md"
+    },
+    {
+      "name": "kimball-fact-table-structure",
+      "title": "Fact table structure",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/fact-table-structure/",
+      "path": ".agents/skills/kimball-fact-table-structure/SKILL.md"
+    },
+    {
+      "name": "kimball-fact-additivity",
+      "title": "Additive, semi-additive, and non-additive facts",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/",
+      "path": ".agents/skills/kimball-fact-additivity/SKILL.md"
+    },
+    {
+      "name": "kimball-fact-nulls",
+      "title": "Nulls in fact tables",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/fact-table-null/",
+      "path": ".agents/skills/kimball-fact-nulls/SKILL.md"
+    },
+    {
+      "name": "kimball-conformed-facts",
+      "title": "Conformed facts",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/conformed-fact/",
+      "path": ".agents/skills/kimball-conformed-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-transaction-facts",
+      "title": "Transaction fact tables",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/transaction-fact-table/",
+      "path": ".agents/skills/kimball-transaction-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-periodic-snapshot",
+      "title": "Periodic snapshot fact tables",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/periodic-snapshot-fact-table/",
+      "path": ".agents/skills/kimball-periodic-snapshot/SKILL.md"
+    },
+    {
+      "name": "kimball-accumulating-snapshot",
+      "title": "Accumulating snapshot fact tables",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/accumulating-snapshot-fact-table/",
+      "path": ".agents/skills/kimball-accumulating-snapshot/SKILL.md"
+    },
+    {
+      "name": "kimball-factless-facts",
+      "title": "Factless fact tables",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/factless-fact-table/",
+      "path": ".agents/skills/kimball-factless-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-aggregate-facts",
+      "title": "Aggregated fact tables or cubes",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/aggregate-fact-table-cube/",
+      "path": ".agents/skills/kimball-aggregate-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-consolidated-facts",
+      "title": "Consolidated fact tables",
+      "category": "Basic Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/consolidated-fact-table/",
+      "path": ".agents/skills/kimball-consolidated-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-dimension-table-structure",
+      "title": "Dimension table structure",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/dimension-table-structure/",
+      "path": ".agents/skills/kimball-dimension-table-structure/SKILL.md"
+    },
+    {
+      "name": "kimball-dimension-surrogate-keys",
+      "title": "Dimension surrogate keys",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/dimension-surrogate-key/",
+      "path": ".agents/skills/kimball-dimension-surrogate-keys/SKILL.md"
+    },
+    {
+      "name": "kimball-natural-durable-keys",
+      "title": "Natural, durable and supernatural keys",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/natural-durable-supernatural-key/",
+      "path": ".agents/skills/kimball-natural-durable-keys/SKILL.md"
+    },
+    {
+      "name": "kimball-drill-down",
+      "title": "Drilling down",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/drilling-down/",
+      "path": ".agents/skills/kimball-drill-down/SKILL.md"
+    },
+    {
+      "name": "kimball-degenerate-dimensions",
+      "title": "Degenerate dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/degenerate-dimension/",
+      "path": ".agents/skills/kimball-degenerate-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-flatten-dimensions",
+      "title": "Denormalized flattened dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/denormalized-flattened-dimension/",
+      "path": ".agents/skills/kimball-flatten-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-multiple-hierarchies",
+      "title": "Multiple hierarchies in dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/multiple-hierarchies/",
+      "path": ".agents/skills/kimball-multiple-hierarchies/SKILL.md"
+    },
+    {
+      "name": "kimball-descriptive-flags",
+      "title": "Flags and indicators as dimension attributes",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/flag-indicator-attribute/",
+      "path": ".agents/skills/kimball-descriptive-flags/SKILL.md"
+    },
+    {
+      "name": "kimball-dimension-null-attributes",
+      "title": "Null attributes in dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/null-dimension-attribute/",
+      "path": ".agents/skills/kimball-dimension-null-attributes/SKILL.md"
+    },
+    {
+      "name": "kimball-calendar-date-dimension",
+      "title": "Calendar date dimension",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/calendar-date-dimension/",
+      "path": ".agents/skills/kimball-calendar-date-dimension/SKILL.md"
+    },
+    {
+      "name": "kimball-role-playing-dimensions",
+      "title": "Role playing dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/role-playing-dimension/",
+      "path": ".agents/skills/kimball-role-playing-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-junk-dimensions",
+      "title": "Junk dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/junk-dimension/",
+      "path": ".agents/skills/kimball-junk-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-avoid-snowflakes",
+      "title": "Snowflaked dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/snowflake-dimension/",
+      "path": ".agents/skills/kimball-avoid-snowflakes/SKILL.md"
+    },
+    {
+      "name": "kimball-outrigger-dimensions",
+      "title": "Outrigger dimensions",
+      "category": "Basic Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+      "path": ".agents/skills/kimball-outrigger-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-conformed-dimensions",
+      "title": "Conformed dimensions",
+      "category": "Integration via Conformed Dimensions",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/conformed-dimension/",
+      "path": ".agents/skills/kimball-conformed-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-shrunken-rollup-dimensions",
+      "title": "Shrunken rollup dimensions",
+      "category": "Integration via Conformed Dimensions",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/shrunken-rollup-dimension/",
+      "path": ".agents/skills/kimball-shrunken-rollup-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-drill-across",
+      "title": "Drilling across",
+      "category": "Integration via Conformed Dimensions",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/drilling-across/",
+      "path": ".agents/skills/kimball-drill-across/SKILL.md"
+    },
+    {
+      "name": "kimball-value-chain",
+      "title": "Value chain",
+      "category": "Integration via Conformed Dimensions",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/value-chain/",
+      "path": ".agents/skills/kimball-value-chain/SKILL.md"
+    },
+    {
+      "name": "kimball-enterprise-bus-architecture",
+      "title": "Enterprise data warehouse bus architecture",
+      "category": "Integration via Conformed Dimensions",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/enterprise-data-warehouse-bus-architecture/",
+      "path": ".agents/skills/kimball-enterprise-bus-architecture/SKILL.md"
+    },
+    {
+      "name": "kimball-enterprise-bus-matrix",
+      "title": "Enterprise data warehouse bus matrix",
+      "category": "Integration via Conformed Dimensions",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/enterprise-data-warehouse-bus-matrix/",
+      "path": ".agents/skills/kimball-enterprise-bus-matrix/SKILL.md"
+    },
+    {
+      "name": "kimball-stakeholder-matrix",
+      "title": "Opportunity/stakeholder matrix",
+      "category": "Integration via Conformed Dimensions",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/opportunity-stakeholder-matrix/",
+      "path": ".agents/skills/kimball-stakeholder-matrix/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-0",
+      "title": "Type 0: Retain original",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-0/",
+      "path": ".agents/skills/kimball-scd-type-0/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-1",
+      "title": "Type 1: Overwrite",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-1/",
+      "path": ".agents/skills/kimball-scd-type-1/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-2",
+      "title": "Type 2: Add new row",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-2/",
+      "path": ".agents/skills/kimball-scd-type-2/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-3",
+      "title": "Type 3: Add new attribute",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-3/",
+      "path": ".agents/skills/kimball-scd-type-3/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-4",
+      "title": "Type 4: Add mini-dimension",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-4-mini-dimension/",
+      "path": ".agents/skills/kimball-scd-type-4/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-5",
+      "title": "Type 5: Add mini-dimension and Type 1 outrigger",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-5/",
+      "path": ".agents/skills/kimball-scd-type-5/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-6",
+      "title": "Type 6: Add Type 1 attributes to Type 2 dimension",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-6/",
+      "path": ".agents/skills/kimball-scd-type-6/SKILL.md"
+    },
+    {
+      "name": "kimball-scd-type-7",
+      "title": "Type 7: Dual Type 1 and Type 2 dimensions",
+      "category": "Slowly Changing Dimension Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-7/",
+      "path": ".agents/skills/kimball-scd-type-7/SKILL.md"
+    },
+    {
+      "name": "kimball-fixed-depth-hierarchies",
+      "title": "Fixed depth positional hierarchies",
+      "category": "Dimension Hierarchy Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/fixed-depth-hierarchy/",
+      "path": ".agents/skills/kimball-fixed-depth-hierarchies/SKILL.md"
+    },
+    {
+      "name": "kimball-slightly-ragged-hierarchies",
+      "title": "Slightly ragged/variable depth hierarchies",
+      "category": "Dimension Hierarchy Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/slightly-ragged-variable-depth-hierarchy/",
+      "path": ".agents/skills/kimball-slightly-ragged-hierarchies/SKILL.md"
+    },
+    {
+      "name": "kimball-ragged-hierarchies",
+      "title": "Ragged/variable depth hierarchies",
+      "category": "Dimension Hierarchy Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/ragged-variable-depth-hierarchy/",
+      "path": ".agents/skills/kimball-ragged-hierarchies/SKILL.md"
+    },
+    {
+      "name": "kimball-fact-surrogate-key",
+      "title": "Fact table surrogate key",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/fact-surrogate-key/",
+      "path": ".agents/skills/kimball-fact-surrogate-key/SKILL.md"
+    },
+    {
+      "name": "kimball-avoid-centipede-facts",
+      "title": "Centipede fact table",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/centipede-fact-table/",
+      "path": ".agents/skills/kimball-avoid-centipede-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-numeric-fact-or-attribute",
+      "title": "Numeric values as attributes or facts",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/numeric/",
+      "path": ".agents/skills/kimball-numeric-fact-or-attribute/SKILL.md"
+    },
+    {
+      "name": "kimball-lag-duration-facts",
+      "title": "Lag/duration facts",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/lag-duration-fact/",
+      "path": ".agents/skills/kimball-lag-duration-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-header-line-facts",
+      "title": "Header/line fact tables",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/header-line-fact-table/",
+      "path": ".agents/skills/kimball-header-line-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-allocated-facts",
+      "title": "Allocated facts",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/allocated-fact/",
+      "path": ".agents/skills/kimball-allocated-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-profit-loss-allocation",
+      "title": "Profit and loss fact tables using allocations",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/profit-loss-fact-table/",
+      "path": ".agents/skills/kimball-profit-loss-allocation/SKILL.md"
+    },
+    {
+      "name": "kimball-multiple-currencies",
+      "title": "Multiple currency facts",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/multiple-currencies/",
+      "path": ".agents/skills/kimball-multiple-currencies/SKILL.md"
+    },
+    {
+      "name": "kimball-multiple-units-of-measure",
+      "title": "Multiple units of measure",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/multiple-units-of-measure/",
+      "path": ".agents/skills/kimball-multiple-units-of-measure/SKILL.md"
+    },
+    {
+      "name": "kimball-year-to-date-facts",
+      "title": "Year-to-date facts",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/year-to-date-fact/",
+      "path": ".agents/skills/kimball-year-to-date-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-multipass-fact-queries",
+      "title": "Multipass SQL to avoid fact-to-fact table joins",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/multipass-sql/",
+      "path": ".agents/skills/kimball-multipass-fact-queries/SKILL.md"
+    },
+    {
+      "name": "kimball-fact-timespan-tracking",
+      "title": "Timespan tracking in fact tables",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/timespan-fact-table/",
+      "path": ".agents/skills/kimball-fact-timespan-tracking/SKILL.md"
+    },
+    {
+      "name": "kimball-late-arriving-facts",
+      "title": "Late arriving facts",
+      "category": "Advanced Fact Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/late-arriving-fact/",
+      "path": ".agents/skills/kimball-late-arriving-facts/SKILL.md"
+    },
+    {
+      "name": "kimball-dimension-to-dimension-joins",
+      "title": "Dimension-to-dimension table joins",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/dimension-to-dimension-join/",
+      "path": ".agents/skills/kimball-dimension-to-dimension-joins/SKILL.md"
+    },
+    {
+      "name": "kimball-multivalued-bridges",
+      "title": "Multivalued dimensions and bridge tables",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/multivalued-dimension-bridge-table/",
+      "path": ".agents/skills/kimball-multivalued-bridges/SKILL.md"
+    },
+    {
+      "name": "kimball-behavior-tag-series",
+      "title": "Behavior tag time series",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/behavior-tag-series-attribute/",
+      "path": ".agents/skills/kimball-behavior-tag-series/SKILL.md"
+    },
+    {
+      "name": "kimball-behavior-study-groups",
+      "title": "Behavior study group",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/behavior-study-group/",
+      "path": ".agents/skills/kimball-behavior-study-groups/SKILL.md"
+    },
+    {
+      "name": "kimball-aggregated-facts-as-attributes",
+      "title": "Aggregated facts as dimension attributes",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/aggregated-fact-attribute/",
+      "path": ".agents/skills/kimball-aggregated-facts-as-attributes/SKILL.md"
+    },
+    {
+      "name": "kimball-dynamic-value-banding",
+      "title": "Dynamic value banding",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/dynamic-value-banding/",
+      "path": ".agents/skills/kimball-dynamic-value-banding/SKILL.md"
+    },
+    {
+      "name": "kimball-text-comments",
+      "title": "Text comments",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/text-comment/",
+      "path": ".agents/skills/kimball-text-comments/SKILL.md"
+    },
+    {
+      "name": "kimball-multiple-time-zones",
+      "title": "Multiple time zones",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/multiple-time-zones/",
+      "path": ".agents/skills/kimball-multiple-time-zones/SKILL.md"
+    },
+    {
+      "name": "kimball-measure-type-dimensions",
+      "title": "Measure type dimensions",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/measure-type-dimension/",
+      "path": ".agents/skills/kimball-measure-type-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-step-dimensions",
+      "title": "Step dimensions",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/step-dimension/",
+      "path": ".agents/skills/kimball-step-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-hot-swappable-dimensions",
+      "title": "Hot swappable dimensions",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/hot-swappable-dimension/",
+      "path": ".agents/skills/kimball-hot-swappable-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-avoid-generic-dimensions",
+      "title": "Abstract generic dimensions",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/abstract-generic-dimension/",
+      "path": ".agents/skills/kimball-avoid-generic-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-audit-dimensions",
+      "title": "Audit dimensions",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/audit-dimension/",
+      "path": ".agents/skills/kimball-audit-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-late-arriving-dimensions",
+      "title": "Late arriving dimensions",
+      "category": "Advanced Dimension Table Techniques",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/late-arriving-dimension/",
+      "path": ".agents/skills/kimball-late-arriving-dimensions/SKILL.md"
+    },
+    {
+      "name": "kimball-supertype-subtype-schemas",
+      "title": "Supertype and subtype schemas for heterogeneous products",
+      "category": "Special Purpose Schemas",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/supertype-subtype-heterogeneous/",
+      "path": ".agents/skills/kimball-supertype-subtype-schemas/SKILL.md"
+    },
+    {
+      "name": "kimball-real-time-fact-tables",
+      "title": "Real-time fact tables",
+      "category": "Special Purpose Schemas",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/realtime-fact-table/",
+      "path": ".agents/skills/kimball-real-time-fact-tables/SKILL.md"
+    },
+    {
+      "name": "kimball-error-event-schemas",
+      "title": "Error event schemas",
+      "category": "Special Purpose Schemas",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/error-event-schema/",
+      "path": ".agents/skills/kimball-error-event-schemas/SKILL.md"
+    }
+  ]
+}
